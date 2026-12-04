@@ -1,0 +1,9 @@
+{
+  "active": true,
+  "sub": "student-42",
+  "student_id": "student-42",
+  "cohort": "2026",
+  "aud": "companion-api",
+  "scope": "companion.read",
+  "exp": 1893456000
+}

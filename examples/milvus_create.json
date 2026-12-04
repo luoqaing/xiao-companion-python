@@ -1,0 +1,25 @@
+{
+  "collectionName": "school_docs",
+  "schema": {
+    "autoId": false,
+    "enabledDynamicField": false,
+    "fields": [
+      {"fieldName": "id", "dataType": "VarChar", "isPrimary": true, "elementTypeParams": {"max_length": 128}},
+      {"fieldName": "text", "dataType": "VarChar", "elementTypeParams": {"max_length": 2000, "enable_analyzer": true}},
+      {"fieldName": "sparse", "dataType": "SparseFloatVector"},
+      {"fieldName": "document_id", "dataType": "VarChar", "elementTypeParams": {"max_length": 128}},
+      {"fieldName": "title", "dataType": "VarChar", "elementTypeParams": {"max_length": 256}},
+      {"fieldName": "version", "dataType": "VarChar", "elementTypeParams": {"max_length": 64}},
+      {"fieldName": "section", "dataType": "VarChar", "elementTypeParams": {"max_length": 128}},
+      {"fieldName": "school_id", "dataType": "VarChar", "elementTypeParams": {"max_length": 64}},
+      {"fieldName": "cohort", "dataType": "VarChar", "elementTypeParams": {"max_length": 64}},
+      {"fieldName": "status", "dataType": "VarChar", "elementTypeParams": {"max_length": 32}}
+    ],
+    "functions": [
+      {"name": "text_bm25_emb", "type": "BM25", "inputFieldNames": ["text"], "outputFieldNames": ["sparse"], "params": {}}
+    ]
+  },
+  "indexParams": [
+    {"fieldName": "sparse", "metricType": "BM25", "indexType": "AUTOINDEX", "params": {}}
+  ]
+}

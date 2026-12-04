@@ -1,0 +1,27 @@
+{
+  "collectionName": "school_docs",
+  "data": [
+    {
+      "id": "demo-enrollment-001-v1",
+      "document_id": "demo-enrollment-001",
+      "title": "虚构选课说明",
+      "version": "demo-v1",
+      "section": "选课与课表核对",
+      "school_id": "school-a",
+      "cohort": "2026",
+      "status": "published",
+      "text": "选课和退课是否成功，应以学校正式教务系统记录为准。课表不能单独证明选课资格或学分完成情况。此条为虚构演示资料。"
+    },
+    {
+      "id": "demo-course-002-v1",
+      "document_id": "demo-course-002",
+      "title": "虚构课程资料说明",
+      "version": "demo-v1",
+      "section": "资料适用范围",
+      "school_id": "school-a",
+      "cohort": "2026",
+      "status": "published",
+      "text": "课程考核安排应以任课教师和学校正式发布的资料为准。此条为虚构演示资料。"
+    }
+  ]
+}
